@@ -1,0 +1,26 @@
+analysis_options:
+  analyzer:
+    errors:
+      unused_import: ignore
+      dead_code: ignore
+  linter:
+    rules:
+      - prefer_single_quotes
+      - always_specify_types
+      - avoid_print
+      - unnecessary_new
+      - prefer_const_constructors
+      - prefer_final_fields
+      - type_annotate_public_apis
+      - public_member_api_docs
+      - lines_longer_than_80_chars
+      - avoid_escaping_inner_quotes_in_string_literals
+      - prefer_is_empty
+      - avoid_types_on_closure_parameters
+      - unnecessary_this
+      - prefer_adjacent_string_concatenation
+      - use_key_in_widget_constructors
+      - prefer_collection_literals
+      - avoid_function_literals_in_foreach_calls
+      - omit_local_variable_types
+      - prefer_trailing_comma
